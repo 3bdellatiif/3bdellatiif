@@ -1,21 +1,34 @@
-# Welcome to My GitHub Profile!
+<h1 align="left">Hi 👋, I'm Abdelrahman Ibrahem</h1>
+<h3 align="left">A passionate frontend developer seeking to learn many things</h3>
 
-👋 Hello there! Thank you for visiting my GitHub profile. Here, you'll find a collection of projects, contributions, and a glimpse into my coding journey. Feel free to explore, fork, or raise issues if you find something interesting or have suggestions.
+- 🌱 I’m currently learning **vue.js**
 
-## About Me
+- 📫 How to reach me **abdelrahmanlatif04@gmail.com**
 
-I'm passionate about technology and love to explore new possibilities through coding. My main areas of interest include web development, machine learning, and so on I believe in the power of collaboration and open source, and I'm always excited to learn and share knowledge with the community.
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://twitter.com/3bdellatiif" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="3bdellatiif" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/abdelrahmanlatif" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abdelrahmanlatif" height="30" width="40" /></a>
+<a href="https://codeforces.com/profile/abdelrahmanlatif04" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="abdelrahmanlatif04" height="30" width="40" /></a>
+</p>
 
-## Get in Touch
+<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>
 
-I'm always open to new opportunities, collaborations, and discussions. Feel free to reach out to me via [email](mailto:abdelrahmanlatif04@gmail.com)!
+<a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a>
 
-## Let's Connect
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
 
-Connect with me on social media:
-- [Facebook](https://www.facebook.com/profile.php?id=100003984241851&mibextid=ZbWKwL)
-- [LinkedIn](https://www.linkedin.com/in/abdelrahmanlatif/)
-- [Twiiter](https://twitter.com/3bdellatiif)
+<a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a>
 
+<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a>
 
-Thank you for stopping by! 😊
+<a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/></a>
+
+<a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
+
+<a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a>
+
+<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/></a>
+</p>
