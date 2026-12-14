@@ -1,11 +1,6 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:42b883&height=200&section=header&text=Abdelrahman%20Ibrahem&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Vue%20%26%20Nuxt&descAlignY=58" alt="Abdelrahman Ibrahem, Full-Stack Developer, Vue and Nuxt" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=42B883&center=true&vCenter=true&width=520&lines=Building+with+Vue+and+Nuxt;Growing+into+backend+development;Open+to+full-time+and+part-time+roles" alt="Building with Vue and Nuxt. Growing into backend development. Open to full-time and part-time roles." />
-</p>
-
+<h1 align="center">Hi 👋, I'm Abdelrahman Ibrahem</h1>
+<h3 align="center">Full-Stack Developer · Vue &amp; Nuxt</h3>
+ 
 <p align="center">
   <a href="https://linkedin.com/in/abdelrahmanlatif"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="mailto:abdelrahmanlatif04@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
